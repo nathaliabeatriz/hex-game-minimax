@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Frijole&display=swap');
+.hex {
+    fill: #f1f5f9;
+    stroke: #94a3b8;
+    stroke-width: 2;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+/* Efeito hover */
+.hex:hover {
+    fill: #cbd5e1;
+}
+
+.hex.player-red {
+    fill: #ef4444;
+}
+
+.hex.player-blue {
+    fill: #3b82f6;
+}
+
+.title{
+    font-family: "Frijole", system-ui;
+    color: #3b82f6;
+    margin-bottom: 20px;
+}
+
+#game-container{
+    display: none;
+}
+
+#game-state{
+    width: 250px;
+}
